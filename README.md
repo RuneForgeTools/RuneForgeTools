@@ -2,13 +2,30 @@
 
 # RuneForgeTools ⚔️
 
-**Free games, gaming utilities, and creative software.**
+**Independent developer of gaming utilities, games, and creative software.**
 
 Welcome to RuneForgeTools! I build games and practical utilities for gaming and creative projects. Explore my projects below.
 
-## 🎮 Featured project: Zelda Save Manager
+## 🦖 Featured project: ARK ASA Transfer Manager
 
-**Version:** v0.1.0 Beta · **Platform:** Windows · **Status:** Public beta
+**Bring your progress with you.**
+
+**Platform:** Windows · **Status:** Early beta · **Price:** $4.99 USD (one-time purchase; future product releases included)
+
+A standalone utility for *ARK: Survival Ascended* players and private-server administrators. Transfer selected survivors, dinosaurs, cryopods and connected buildings between saves, create a new world from an existing save, or manage local private servers.
+
+- Transfer worlds and reassign survivors to verified players
+- Select multiple creatures and review mod requirements
+- Transfer connected buildings with automatic terrain placement assistance
+- Manage local servers and undo recorded transfers where supported
+
+**[Get it on itch.io](https://runeforgetools.itch.io/ark-asa-transfer-manager)** · **[Get it on GameServersHub](https://gameservershub.com/resources/ark-survival-ascended/tools-utilities/ark-asa-transfer-manager)**
+
+> Early beta: keep backups and verify transferred content in ARK. Compatibility varies with save versions, maps and mods. Unofficial utility; not affiliated with or endorsed by Studio Wildcard.
+
+## 🎮 Zelda Save Manager
+
+**Version:** v0.1.0-beta.6 · **Platform:** Windows · **Status:** Free public beta
 
 **One computer, multiple players. One player, multiple computers.**
 
@@ -24,9 +41,9 @@ Zelda Save Manager is a fan-made Windows utility for *The Legend of Zelda: Ocari
 - Review progression guidance as you update collected items
 - Enjoy a Zelda-inspired interface
 
-**[⬇️ Download the Windows beta](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/releases/download/v0.1.0-beta.1/ZeldaSaveManager_v0.1.0-beta.1_Windows.zip)**
+**[⬇️ Download the Windows beta](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/releases/latest)**
 
-[Release notes](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/releases/tag/v0.1.0-beta.1) · [Project page](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases) · [Report a bug or suggest a feature](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/issues)
+[Release notes](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/releases/latest) · [Project page](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases) · [Report a bug or suggest a feature](https://github.com/RuneForgeTools/ZeldaSaveManager-Releases/issues)
 
 > **Beta software:** Features and compatibility may change. Please report issues so future releases can improve.
 
@@ -40,11 +57,15 @@ Red Panda Den is a browser-based cooperative survival card game. Play directly i
 
 ## 🛠️ What's next?
 
-I'm continuing to develop Zelda Save Manager and Red Panda Den, alongside ideas for future games and creative utilities. Follow this profile or watch the releases repository for updates.
+I'm continuing to develop ARK ASA Transfer Manager, Zelda Save Manager and Red Panda Den, alongside ideas for future games and creative utilities. Follow this profile for project updates.
+
+## 💬 Community and support
+
+**[Join the RuneForge Tools Discord](https://discord.gg/F7MCq3HBDh)** for support, announcements, bug reports and feature requests.
 
 ## ☕ Support development
 
-These tools are free to use. If you'd like to support continued development, visit **[RuneForgeTools on Ko-fi](https://ko-fi.com/runeforgetools)**.
+Zelda Save Manager remains free to use. If you'd like to support continued development, visit **[RuneForgeTools on Ko-fi](https://ko-fi.com/runeforgetools)**.
 
 ---
 
